@@ -1,0 +1,10 @@
+ipykernel==6.7.0
+python-dotenv==0.19.2
+sqlalchemy==1.4.31
+pyodbc==4.0.32
+pandas==1.4.0
+numpy==1.22.1
+openpyxl==3.0.9
+pytest==7.1.2
+fastparquet==2022.12.0
+flake8==7.0.0
